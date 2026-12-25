@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PayEcho Soundbox</string>
+    <string name="notification_listener_label">PayEcho Payment Alerts</string>
+    <string name="channel_payment_sound_name">Payment Alerts (With Chime)</string>
+    <string name="channel_payment_sound_desc">Instant payment confirmation notifications with a chime sound.</string>
+    <string name="channel_payment_voice_name">Payment Alerts (Voice Readout)</string>
+    <string name="channel_payment_voice_desc">Silent high-priority visual notifications paired with spoken TTS announcements.</string>
+    <string name="channel_keepalive_name">Soundbox Active Status</string>
+    <string name="channel_keepalive_desc">Low-priority persistent indicator that prevents Android from delaying payment alerts.</string>
+</resources>
